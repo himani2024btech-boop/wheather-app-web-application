@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Welcome Section -->
+    <div class="welcome" id="welcome">
+      <h1>Welcome to Weather App 🌤️</h1>
+    </div>
+
+    <!-- Search Section -->
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Enter city name" />
+      <button onclick="getWeatherByCity()">Get Weather</button>
+      <button onclick="getWeatherByLocation()">📍 Use My Location</button>
+    </div>
+
+    <!-- Weather Info -->
+    <div id="weatherBox" class="weather-box"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
